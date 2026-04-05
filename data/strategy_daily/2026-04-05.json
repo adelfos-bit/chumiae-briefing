@@ -1,0 +1,372 @@
+{
+  "date": "2026-04-05",
+  "analyzed_at": "2026-04-05T15:42:01.416879",
+  "news_stats": {
+    "date": "2026-04-05",
+    "total_articles": 173,
+    "chumiae_articles": 101,
+    "sentiment": {
+      "positive": 75,
+      "negative": 9,
+      "neutral": 17,
+      "pos_pct": 74,
+      "neg_pct": 9,
+      "neu_pct": 17
+    },
+    "comments": {
+      "total": 581,
+      "positive": 85,
+      "negative": 39,
+      "neutral": 457,
+      "pos_pct": 15,
+      "neg_pct": 7,
+      "neu_pct": 79
+    },
+    "candidate_exposure": {
+      "추미애": 101,
+      "김동연": 86,
+      "김병욱": 0,
+      "임종석": 0,
+      "전해철": 0,
+      "원희룡": 0,
+      "유정복": 1
+    },
+    "top_keywords": [
+      [
+        "경선",
+        73
+      ],
+      [
+        "경제",
+        25
+      ],
+      [
+        "반도체",
+        18
+      ],
+      [
+        "공약",
+        10
+      ],
+      [
+        "비전",
+        8
+      ],
+      [
+        "복지",
+        5
+      ],
+      [
+        "여론조사",
+        5
+      ],
+      [
+        "청년",
+        5
+      ],
+      [
+        "토론",
+        4
+      ],
+      [
+        "개혁",
+        3
+      ]
+    ],
+    "top_articles": [
+      {
+        "title": "공천 파동 수습 안되는 국민의힘… 컷오프 이진숙 보궐출마 타진",
+        "description": "그는 “(민주당은) 법조인인 추미애 후보가 될 가능성이 높지 않겠냐”며 “반도체 전문가인 기업인을 모셔 와 반도체 전문가인 양 최고위원과 경선한다면 반도체로 선거 국면을 끌고 갈 수 있다고 봤다”고 설명했다.",
+        "link": "https://n.news.naver.com/mnews/article/029/0003019983?sid=100",
+        "originallink": "https://www.dt.co.kr/article/12055741?ref=naver",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 2,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 2,
+          "pos_pct": 0,
+          "top_comments": [
+            {
+              "text": "찢 내란 부역당! 엔츄파도스당! ㅋ 꺼져! 웰빙숙이들.",
+              "likes": 0,
+              "dislikes": 0,
+              "date": "2026-04-05T15:37:10+0900"
+            },
+            {
+              "text": "장동혁 지도부가 참 일을 못하네 이진숙  전 방통위원장한테 미리 말을 하고  보궐선거를 제시해야지  컷오프시키고 이제와서 저렇게 말하냐  주호영 죽이기냐?",
+              "likes": 0,
+              "dislikes": 0,
+              "date": "2026-04-05T15:31:35+0900"
+            }
+          ]
+        }
+      },
+      {
+        "title": "장동혁, 이진숙에 '보궐 출마' 공개 요청…국회 역할론 부각",
+        "description": "그는 \"상대 진영에서 추미애 후보가 유력한 상황에서 반도체 전문가 간 맞대결 구도를 만들고자 했다\"며 \"기업인 접촉을 시도했지만 최종적으로 영입에 실패했다\"고 설명했다. 이는 전략적 '이슈 선거' 구상과 현실적 인재난... ",
+        "link": "https://www.ppss.kr/news/articleView.html?idxno=291427",
+        "originallink": "https://www.ppss.kr/news/articleView.html?idxno=291427",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 67,
+        "neg_pct": 33,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      },
+      {
+        "title": "추미애, 타운홀미팅 정례화…도청 간부회의 온라인 공개",
+        "description": "더불어민주당 추미애 경기도지사 경선후보가 5일 타운홀미팅 정례화, 최소돌봄기준선 마련 등 '공약 3탄'을 발표했다. 추 후보는 이날 ▲도민이 중심인 경기 ▲하나의 경기도·따뜻한 복지 ▲아낌없는 육아 지원 ▲경기... ",
+        "link": "https://n.news.naver.com/mnews/article/003/0013868241?sid=102",
+        "originallink": "https://www.newsis.com/view/NISX20260405_0003578295",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      },
+      {
+        "title": "[與경기지사 후보 경선] 추미애 \"(국무회의 처럼) 간부회의 공개\" 약속",
+        "description": "추미애 더불어민주당 경기도지사 경선 후보가 2일 수원에서 열린 경기도 마을정책 추진단 정책간담회에 참석해 인사말을 하고 있다. 사진=권영민 기자 추미애 더불어민주당 경기도지사 경선 후보는 5일 \"(도지사가 되면)... ",
+        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3549149",
+        "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3549149",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      },
+      {
+        "title": "민주당 경기지사 경선 투표 돌입…표심 경쟁 [정치오늘]",
+        "description": "더불어민주당 경기도지사 후보 선출을 위한 본경선 투표를 앞두고 왼쪽부터 추미애·김동연·한준호... 추미애 경선후보도 이날 경기도 공약 3탄으로 \"도민과 함께하는 타운홀 미팅을 정례화하겠다\"고 밝혔다. 추 후보는... ",
+        "link": "http://www.sisaon.co.kr/news/articleView.html?idxno=182107",
+        "originallink": "http://www.sisaon.co.kr/news/articleView.html?idxno=182107",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애",
+          "김동연"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      },
+      {
+        "title": "한동훈 “‘그알’ 조진 대통령과 맞장구언론 한심…공소취소 밑밥 국조...",
+        "description": "민주당 서영교 의원은 저를 ‘설계자’라고, 추미애 의원은 ‘주범’이라고 했는데 뭐의 주범이란 거냐”며 “제 말이 거짓이면 증인으로 불러 위증으로 고발·처벌하고 정치권에서 완전 날려버릴텐데 좋은 기회를... ",
+        "link": "https://n.news.naver.com/mnews/article/029/0003019976?sid=100",
+        "originallink": "https://www.dt.co.kr/article/12055734?ref=naver",
+        "pubDate": "2026-04-05",
+        "sentiment": "부정",
+        "pos_pct": 0,
+        "neg_pct": 100,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 20,
+          "positive": 1,
+          "negative": 4,
+          "neutral": 15,
+          "pos_pct": 5,
+          "top_comments": [
+            {
+              "text": "윤석열은 계럼으로 인한 내란죄. 이재명은 대북송금으로 인한 외환죄 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 빨리 재판을 진행시켜라  북한에 목줄잡힌 이재명이",
+              "likes": 0,
+              "dislikes": 0,
+              "date": "2026-04-05T15:39:45+0900"
+            },
+            {
+              "text": "진짜 찢을 찢을 사람은 한동훈  밖에  없을것 같다",
+              "likes": 1,
+              "dislikes": 0,
+              "date": "2026-04-05T15:38:47+0900"
+            },
+            {
+              "text": "한동훈이   나라를 살린다 사법파괴  시스템 붕괴는힘없는 국민들 죽이기다    차기대통 한동훈",
+              "likes": 2,
+              "dislikes": 0,
+              "date": "2026-04-05T15:38:36+0900"
+            },
+            {
+              "text": "한동훈이  옳다    증인으로 불러라  쫄보들아",
+              "likes": 0,
+              "dislikes": 0,
+              "date": "2026-04-05T15:38:16+0900"
+            },
+            {
+              "text": "민주당아   한동훈이 설계다했다며   그럼 한동훈을 불러서   조지면 정치생명 끝장낼 좋은 기회아니냐 ?  조작국조라고  천명한거나 마찬가지고   녹취록도 풀때마다   이재명과 관계 다드러나는데   ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ   그냥  전체녹취록  풀고    한동훈을 불러서 정치생명을 끝내   감옥에도  보낼수 있음 보내고  이기회에  근데  왜 못하냐  대체 ㅋㅋㅋ",
+              "likes": 2,
+              "dislikes": 0,
+              "date": "2026-04-05T15:37:41+0900"
+            }
+          ]
+        }
+      },
+      {
+        "title": "장동혁 \"이진숙, 국회 와서 싸워달라\"…대구 보궐 영입 시사",
+        "description": "장 대표는 \"저쪽(더불어민주당)은 법조인인 추미애 후보가 될 가능성이 높지 않으냐\"며 \"반도체 전문가인 기업인을 모셔 와 반도체 전문가인 양향자 최고위원과 경선한다면 반도체로 선거 국면을 끌고 갈 수 있다고... ",
+        "link": "https://n.news.naver.com/mnews/article/448/0000601548?sid=100",
+        "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/04/05/2026040590073.html",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      },
+      {
+        "title": "민주당 경기지사 후보 적합도, 추미애 가장 앞서",
+        "description": "여론조사에서 추미애 후보가 가장 앞서는 것으로 조사됐다. ▲ 4일 더불어민주당 경기지사 본경선 합동연설회에 앞서 한준호·추미애·김동연후보(왼쪽부터)가 기념촬영을 하고 있다. [김동연 후보 측 제공]... ",
+        "link": "https://www.kpinews.kr/newsView/1065590550886444",
+        "originallink": "https://www.kpinews.kr/newsView/1065590550886444",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애",
+          "김동연"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      },
+      {
+        "title": "국힘, 경기지사 후보 구인난에 대구 충북 등 공천 난맥상 혼란",
+        "description": "장 대표는 \"저쪽(더불어민주당)은 법조인인 추미애 후보가 될 가능성이 높지 않으냐\"며 \"반도체 전문가인 기업인을 모셔 와 반도체 전문가인 양향자 최고위원과 경선을 치른다면 반도체로 선거 국면을 끌고 갈 수 있다고... ",
+        "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3018582",
+        "originallink": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3018582",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      },
+      {
+        "title": "추미애, 타운홀 미팅 정례화·도청 간부회의 공개 등 공약 3탄 발표",
+        "description": "도민 참여형 거버넌스 구현·행정 투명성 제고 최소 돌봄 기준선·임산부 원스톱 서비스 등 포함 추미애 후보 공약 3탄 웹자보. /추미애 후보 측 제공 더불어민주당 추미애 경기도지사 경선 후보가 도민 참여 타운홀... ",
+        "link": "https://www.kyeongin.com/article/1761362",
+        "originallink": "https://www.kyeongin.com/article/1761362",
+        "pubDate": "2026-04-05",
+        "sentiment": "긍정",
+        "pos_pct": 100,
+        "neg_pct": 0,
+        "candidates_mentioned": [
+          "추미애"
+        ],
+        "is_chumiae": true,
+        "comments": {
+          "count": 0,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "pos_pct": 0,
+          "top_comments": []
+        }
+      }
+    ]
+  },
+  "trends": {
+    "article_change": 0,
+    "sentiment_change": 0,
+    "comment_change": 0,
+    "alert_level": "normal",
+    "alerts": []
+  },
+  "social_summary": {
+    "youtube": {
+      "status": "수집완료",
+      "count": 20
+    },
+    "twitter": {
+      "status": "수집완료",
+      "count": 23
+    },
+    "community": {
+      "status": "수집완료",
+      "count": 40
+    },
+    "naver_comments": {
+      "status": "수집완료",
+      "count": 0
+    }
+  },
+  "ai_strategy": "# 📡 추미애 캠프 전략 지시서 | D-59 | 04.05\n\n---\n\n━━━ 핵심 진단 ━━━\n경선 본투표 돌입. 기사 101건·긍정 74%로 미디어 주도권 확보, 김동연(86건) 대비 우위 유지 중. 단, SNS 조회 35,190회·댓글 581건 중 👍15%에 그쳐 지지 온도가 미디어 열기를 따라가지 못함. 시민단체 사퇴 촉구 기사가 확산 전 차단 필요.\n\n---\n\n🎯 핵심 미션\n\"경선 투표 중 부동층 당원을 '간부회의 공개' 공약으로 설득하고, 사퇴 촉구 프레임을 선제 역전시켜라\"\n\n---\n\n✅ 즉시 실행\n\n⚡ **오늘 안에** — 타운홀·간부회의 공개 공약을 30초 세로형 영상으로 제작, 유튜브·인스타 릴스 동시 배포. 제목: \"경기도청 회의, 도민이 직접 봅니다.\" 댓글 반응 유도 질문 포함(\"이 공약 필요하세요?\").\n\n📋 **이번 주** — 경선 키워드 1위 '경선(73회)' + 2위 '경제(25회)' 결합. \"추미애의 경기 경제 비전\" 카드뉴스 3종(반도체·청년일자리·GTX) 제작해 당원 커뮤니티 40개 채널 개별 배포. 뻔한 공약 나열 말고 **수치(일자리 N만개, 노선 N개)** 반드시 명시.\n\n🎯 **경쟁자 대응** — 김동연: \"현직 4년, 경기 재정자립도 변화 없음\" 데이터 기반 대조 메시지 준비. 직접 공격 대신 \"변화가 필요한 이유\" 프레임으로 우회. 원희룡·유정복은 본선용으로 보류, 경선 집중.\n\n---\n\n⚡ 위기/기회\n\n🔴 **위기**: \"시민단체 사퇴 촉구·무아지경\" 기사 — 방치 시 부정 프레임 고착. 오늘 중 캠프 공식 입장문 1줄 발표: \"도민과의 약속으로 답하겠다\" + 공약 링크 첨부로 역공.\n\n🟢 **기회**: 국민의힘 경기지사 후보 구인 실패·공천 난맥상 기사 다수 → \"상대는 후보도 없다\" 메시지로 본선 기대감 자연스럽게 환기. 당원 결집 명분으로 활용.\n\n---\n\n🔮 내일 주목\n① 경선 중간 투표율 — 저조 시 당원 문자 독려 즉시 가동\n② 사퇴 촉구 기사 추가 확산 여부 — 포털 노출량 재확인",
+  "fallback_strategy": null
+}
